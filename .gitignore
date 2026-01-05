@@ -1,0 +1,57 @@
+# Playwright MCP
+.playwright-mcp/
+
+# Unity Generated (Brandon project)
+Brandon/[Ll]ibrary/
+Brandon/[Tt]emp/
+Brandon/[Oo]bj/
+Brandon/[Bb]uild/
+Brandon/[Bb]uilds/
+Brandon/[Ll]ogs/
+Brandon/[Uu]ser[Ss]ettings/
+Brandon/[Mm]emoryCaptures/
+Brandon/[Rr]ecordings/
+
+# Large downloaded assets
+Brandon/[Dd]ownloads/
+Brandon/Assets/[Dd]ownloads/
+
+# Unity auto generated files
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+mono_crash.*.json
+
+# Unity builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# IDE
+.idea/
+.vs/
+*.DotSettings.user
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

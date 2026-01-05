@@ -1,0 +1,19 @@
+{
+    "name": "Brandon.Visuals",
+    "rootNamespace": "Brandon",
+    "references": [
+        "Brandon.Core",
+        "Brandon.Enemy",
+        "Brandon.UI",
+        "Brandon.Utils"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

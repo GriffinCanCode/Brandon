@@ -1,0 +1,19 @@
+{
+    "name": "Brandon.Environment",
+    "rootNamespace": "Brandon.Environment",
+    "references": [
+        "Brandon.Core",
+        "Brandon.Enemy",
+        "Brandon.Utils",
+        "Unity.AI.Navigation"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

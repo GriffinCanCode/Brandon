@@ -1,0 +1,17 @@
+{
+    "name": "Brandon.UI",
+    "rootNamespace": "Brandon.UI",
+    "references": [
+        "Brandon.Core",
+        "Brandon.Utils"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
